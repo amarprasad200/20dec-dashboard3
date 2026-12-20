@@ -1,0 +1,8 @@
+{
+  "name": "founderos-ai-services-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "echo Static dashboard ready for Vercel deployment"
+  }
+}
